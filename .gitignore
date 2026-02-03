@@ -25,3 +25,5 @@ npm-debug.log*
 
 # TypeChain
 typechain-types/
+package-lock.json
+*.pdf
